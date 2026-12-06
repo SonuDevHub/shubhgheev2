@@ -1,0 +1,341 @@
+/* Indian Shepherds Design System — generated from tokens.json */
+:root, [data-theme="light"] {
+  --surface: #fef9e8; /* Page background. Cream sampled from the logo (light); deep forest (forest). */
+  --surface-raised: #fffdf6; /* Cards, header, inputs and menus sitting on surface. */
+  --surface-tint: #fef1c4; /* Pale-gold band for alternating sections and selected states. */
+  --ink: #0a3202; /* Headings and body text on surface, surface-raised, surface-tint. The logo green. */
+  --ink-muted: #4d5c3f; /* Secondary text and captions on surface, surface-raised, surface-tint. */
+  --primary: #0a3202; /* Main button fill and active nav. Logo green on cream; gold on forest. */
+  --primary-hover: #1d4d0e; /* Hover and pressed fill for primary. */
+  --on-primary: #fef9e3; /* Text and icons on primary and primary-hover. */
+  --gold: #f4b215; /* Logo gold. Fill for the ribbon, gold button and highlights. Never text on light surfaces. */
+  --gold-hover: #e59c0a; /* Hover fill for gold buttons. */
+  --gold-light: #fdd75f; /* Top of the gold gradient, sun arc, drop highlight. Fill only. */
+  --gold-deep: #c07602; /* Outer ring and ornament lines. Decorative only; carries no meaning on its own. */
+  --on-gold: #0a3202; /* Text and icons on gold, gold-hover, gold-light and the gold gradient. */
+  --gold-ink: #855000; /* Gold-brown for overlines, links and prices-off text on surface, surface-raised, surface-tint. */
+  --leaf: #4f6f02; /* Olive from the hillside. Secondary accent text and icons on surface, surface-raised. */
+  --line: #ebd99c; /* Decorative hairlines and card borders. Not for control edges. */
+  --control-border: #827643; /* Borders of inputs, selects, chips and steppers (3:1 on all surfaces). */
+  --focus-ring: #0a3202; /* 2px solid keyboard focus outline with 2px offset. */
+  --success: #376308; /* Success text and icons on success-soft and surfaces. Pair with a word. */
+  --success-soft: #eaf2d2; /* Success message background. */
+  --danger: #a32d14; /* Error text, error borders and icons on danger-soft and surfaces. Pair with a word. */
+  --danger-soft: #fce5d8; /* Error message background. */
+  --shadow-sm: 0 1px 3px rgba(10,50,2,0.08), 0 1px 2px rgba(133,80,0,0.06); /* Resting cards. */
+  --shadow-md: 0 8px 24px rgba(10,50,2,0.10), 0 2px 6px rgba(133,80,0,0.08); /* Card hover, dropdown menus. */
+  --shadow-lg: 0 20px 48px rgba(10,50,2,0.16); /* Dialogs and cart drawer. */
+}
+[data-theme="forest"] {
+  --surface: #0a2603;
+  --surface-raised: #123409;
+  --surface-tint: #1a400e;
+  --ink: #fef9e3;
+  --ink-muted: #c5cfae;
+  --primary: #fdcb36;
+  --primary-hover: #fdd75f;
+  --on-primary: #0a3202;
+  --gold: #f4b215;
+  --gold-hover: #fdc536;
+  --gold-light: #fdd75f;
+  --gold-deep: #d39616;
+  --on-gold: #0a3202;
+  --gold-ink: #fdcb36;
+  --leaf: #a9c964;
+  --line: #2e5622;
+  --control-border: #8fa574;
+  --focus-ring: #fdcb36;
+  --success: #b7da73;
+  --success-soft: #1f470f;
+  --danger: #ffaa92;
+  --danger-soft: #4a1e0e;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md: 0 8px 24px rgba(0,0,0,0.45);
+  --shadow-lg: 0 20px 48px rgba(0,0,0,0.55);
+}
+:root {
+  --space-1: 4px; /* Icon to label hairline gap. */
+  --space-2: 8px; /* Gap inside chips, label to input. */
+  --space-3: 12px; /* Gap between buttons or chips. */
+  --space-4: 16px; /* Default gap; mobile page gutter. */
+  --space-5: 24px; /* Card padding; grid gap. */
+  --space-6: 32px; /* Desktop page gutter; block spacing. */
+  --space-7: 48px; /* Heading block to content. */
+  --space-8: 64px; /* Section padding on phones. */
+  --space-9: 96px; /* Section padding on desktop. */
+  --space-10: 128px; /* Hero breathing room. */
+  --radius-sm: 4px; /* Small tags, focus corners. */
+  --radius-md: 8px; /* Inputs, selects, notices. */
+  --radius-lg: 16px; /* Product cards, panels, images. */
+  --radius-xl: 24px; /* Hero panels, large feature blocks. */
+  --radius-pill: 999px; /* Buttons, chips, quantity stepper. */
+  --border-thin: 1px; /* Hairlines, card and input borders. */
+  --border-thick: 2px; /* Outline buttons, selected chips, focus ring. */
+  --container-max: 1200px; /* Maximum content width. */
+  --container-text: 720px; /* Maximum width for long reading. */
+  --header-height: 80px; /* Desktop header; 64px on phones. */
+  --tap-target: 48px; /* Minimum height of buttons and inputs. */
+  --bp-sm: 640px; /* Two-column product grid from here. */
+  --bp-md: 768px; /* Full nav and side-by-side hero from here. */
+  --bp-lg: 1024px; /* Three to four column grids from here. */
+  --bp-xl: 1280px; /* Container stops growing. */
+  --font-display: "Crimson Pro", "Noto Serif Devanagari", Georgia, serif;
+  --font-body: Mukta, "Noto Sans Devanagari", system-ui, sans-serif;
+  --text-display: 700 64px/68px var(--font-display); /* Hero headline, once per page. */
+  --text-h1: 700 48px/54px var(--font-display); /* Page title. */
+  --text-h2: 700 36px/42px var(--font-display); /* Section title. */
+  --text-h3: 700 28px/34px var(--font-display); /* Sub-section and feature title. */
+  --text-h4: 600 22px/28px var(--font-display); /* Product name, card title. */
+  --text-tagline: italic 500 22px/30px var(--font-display); /* The brand tagline and pull quotes only. */
+  --text-display-mobile: 700 42px/46px var(--font-display); /* Hero headline on phones. */
+  --text-h1-mobile: 700 34px/40px var(--font-display); /* Page title on phones. */
+  --text-h2-mobile: 700 28px/34px var(--font-display); /* Section title on phones. */
+  --text-h3-mobile: 700 23px/30px var(--font-display); /* Sub-section title on phones. */
+  --text-body-lg: 400 18px/30px var(--font-body); /* Intro paragraphs and hero support text. */
+  --text-body: 400 16px/26px var(--font-body); /* Default body copy. Never smaller for paragraphs. */
+  --text-body-sm: 400 14px/22px var(--font-body); /* Card details, help text, footer links. */
+  --text-caption: 400 13px/20px var(--font-body); /* Legal lines, image captions. */
+  --text-button: 600 16px/20px var(--font-body); /* Buttons and nav links. */
+  --text-label: 600 14px/20px var(--font-body); /* Form labels, chips. */
+  --text-overline: 700 13px/18px var(--font-body); /* Uppercase eyebrow above section titles, in gold-ink. */
+  --text-price: 700 30px/34px var(--font-display); /* Product price. */
+}
+.display {
+  font-family: var(--font-display);
+  font-size: 64px;
+  line-height: 68px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h1 {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 54px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h2 {
+  font-family: var(--font-display);
+  font-size: 36px;
+  line-height: 42px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h3 {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h4 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.tagline {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 500;
+  letter-spacing: 0;
+  font-style: italic;
+}
+.display-mobile {
+  font-family: var(--font-display);
+  font-size: 42px;
+  line-height: 46px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h1-mobile {
+  font-family: var(--font-display);
+  font-size: 34px;
+  line-height: 40px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h2-mobile {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.h3-mobile {
+  font-family: var(--font-display);
+  font-size: 23px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.body-lg {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-sm {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.caption {
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.button {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.overline {
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.price {
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 34px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Crimson Pro";
+  src: url("../fonts/crimson-pro-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Crimson Pro";
+  src: url("../fonts/crimson-pro-latin-wght-italic.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Crimson Pro";
+  src: url("../fonts/crimson-pro-latin-ext-wght-normal.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Crimson Pro";
+  src: url("../fonts/crimson-pro-latin-ext-wght-italic.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Mukta";
+  src: url("../fonts/mukta-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Mukta";
+  src: url("../fonts/mukta-latin-ext-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Mukta";
+  src: url("../fonts/mukta-devanagari-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;
+}
+@font-face {
+  font-family: "Mukta";
+  src: url("../fonts/mukta-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Mukta";
+  src: url("../fonts/mukta-latin-ext-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Mukta";
+  src: url("../fonts/mukta-devanagari-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;
+}
+@font-face {
+  font-family: "Mukta";
+  src: url("../fonts/mukta-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Mukta";
+  src: url("../fonts/mukta-latin-ext-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Mukta";
+  src: url("../fonts/mukta-devanagari-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;
+}
+@font-face {
+  font-family: "Noto Serif Devanagari";
+  src: url("../fonts/noto-serif-devanagari-devanagari-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;
+}
