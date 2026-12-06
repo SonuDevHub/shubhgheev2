@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://shuddhghee.vercel.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/shop.html</loc><priority>0.9</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/story.html</loc><priority>0.6</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/contact.html</loc><priority>0.6</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/policies.html</loc><priority>0.6</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/bulk.html</loc><priority>0.6</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/faq.html</loc><priority>0.6</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/blog.html</loc><priority>0.6</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/product-shuddh-ghee-jar.html</loc><priority>0.8</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/product-shuddh-ghee-tin.html</loc><priority>0.8</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/product-shuddh-ghee-gift.html</loc><priority>0.8</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/post-how-to-store-ghee.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/post-why-ghee-turns-grainy.html</loc><lastmod>2026-11-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/post-from-butter-to-ghee.html</loc><lastmod>2026-11-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/post-reading-a-ghee-label.html</loc><lastmod>2026-11-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://shuddhghee.vercel.app/post-everyday-cooking-with-ghee.html</loc><lastmod>2026-10-31</lastmod><priority>0.6</priority></url>
+</urlset>

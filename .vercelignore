@@ -1,0 +1,5 @@
+# Local dev helpers, not part of the site
+_h.html
+screens
+.gitignore
+.vercelignore

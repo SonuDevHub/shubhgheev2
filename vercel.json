@@ -1,0 +1,113 @@
+{
+    "$schema": "https://openapi.vercel.sh/vercel.json",
+    "cleanUrls": false,
+    "trailingSlash": false,
+    "redirects": [
+        {
+            "source": "/product.php",
+            "has": [
+                {
+                    "type": "query",
+                    "key": "p",
+                    "value": "(?<slug>[a-z0-9-]+)"
+                }
+            ],
+            "destination": "/product-:slug.html",
+            "permanent": true
+        },
+        {
+            "source": "/post.php",
+            "has": [
+                {
+                    "type": "query",
+                    "key": "p",
+                    "value": "(?<slug>[a-z0-9-]+)"
+                }
+            ],
+            "destination": "/post-:slug.html",
+            "permanent": true
+        },
+        {
+            "source": "/product.php",
+            "destination": "/shop.html",
+            "permanent": true
+        },
+        {
+            "source": "/post.php",
+            "destination": "/blog.html",
+            "permanent": true
+        },
+        {
+            "source": "/index.php",
+            "destination": "/",
+            "permanent": true
+        },
+        {
+            "source": "/:page(shop|cart|checkout|story|contact|policies|bulk|faq|wishlist|blog).php",
+            "destination": "/:page.html",
+            "permanent": true
+        }
+    ],
+    "headers": [
+        {
+            "source": "/(.*)",
+            "headers": [
+                {
+                    "key": "Content-Security-Policy",
+                    "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+                },
+                {
+                    "key": "Strict-Transport-Security",
+                    "value": "max-age=63072000"
+                },
+                {
+                    "key": "X-Content-Type-Options",
+                    "value": "nosniff"
+                },
+                {
+                    "key": "X-Frame-Options",
+                    "value": "DENY"
+                },
+                {
+                    "key": "Referrer-Policy",
+                    "value": "strict-origin-when-cross-origin"
+                },
+                {
+                    "key": "Permissions-Policy",
+                    "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+                },
+                {
+                    "key": "Cross-Origin-Opener-Policy",
+                    "value": "same-origin-allow-popups"
+                }
+            ]
+        },
+        {
+            "source": "/assets/(css|js|fonts)/(.*)",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "public, max-age=31536000, immutable"
+                }
+            ]
+        },
+        {
+            "source": "/assets/media/(.*)",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "public, max-age=604800, stale-while-revalidate=2592000"
+                }
+            ]
+        },
+        {
+            "source": "/assets/img/(.*)",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "public, max-age=86400, stale-while-revalidate=604800"
+                }
+            ]
+        }
+    ]
+}

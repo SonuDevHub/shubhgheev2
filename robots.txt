@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /cart.html
+Disallow: /checkout.html
+Disallow: /wishlist.html
+Disallow: /thank-you.html
+
+Sitemap: https://shuddhghee.vercel.app/sitemap.xml
